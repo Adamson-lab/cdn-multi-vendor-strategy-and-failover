@@ -1,0 +1,3 @@
+provider_id: cdn-tertiary
+role: TERTIARY_SURGE_EDGE
+default_failover_action: ABSORB_SPILLOVER

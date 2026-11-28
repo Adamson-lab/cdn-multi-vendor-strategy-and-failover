@@ -1,0 +1,8 @@
+flowchart LR
+    Profiles["failover-profiles/*.yaml"] --> Parser["parse_cdn_yaml"]
+    Parser --> Validator["validate_cdn_rule"]
+    Validator --> Posture["evaluate_failover_posture"]
+    Posture --> Compiler["compile_cdn_rules"]
+    Compiler --> ProvOut["generated/<provider>/*.json"]
+    Compiler --> Matrix["generated/unified-reports/cdn-failover-matrix.csv"]
+    Compiler --> Chain["CdnAuditLedger"]

@@ -1,0 +1,9 @@
+{
+  "allowed_providers": ["cdn-primary", "cdn-secondary", "cdn-tertiary"],
+  "allowed_modes": ["ACTIVE_PRIMARY", "WARM_STANDBY", "FAILOVER_ACTIVE"],
+  "allowed_strategies": ["WEIGHTED_DNS", "ANYCAST_BGP", "EDGE_WORKER_SPLIT", "HEALTH_CIRCUIT"],
+  "min_weight": 0,
+  "max_weight": 100,
+  "min_health_threshold": 1,
+  "max_health_threshold": 10
+}

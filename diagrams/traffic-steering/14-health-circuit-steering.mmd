@@ -1,0 +1,4 @@
+flowchart LR
+    Circuit["HEALTH_CIRCUIT"] --> Trip{"Error Rate High?"}
+    Trip -->|Yes| Shift["Shift Weight"]
+    Trip -->|No| Stay["Maintain Weight"]

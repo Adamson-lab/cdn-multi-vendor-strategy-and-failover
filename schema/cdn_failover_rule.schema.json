@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Multi-Vendor CDN Failover Policy Rule",
+  "type": "object",
+  "required": [
+    "route_id",
+    "provider",
+    "weight",
+    "mode",
+    "strategy",
+    "health_threshold",
+    "origin_shield",
+    "auto_failover",
+    "owner_team"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "route_id": { "type": "string", "minLength": 4, "maxLength": 64 },
+    "provider": { "enum": ["cdn-primary", "cdn-secondary", "cdn-tertiary"] },
+    "weight": { "type": "integer", "minimum": 0, "maximum": 100 },
+    "mode": { "enum": ["ACTIVE_PRIMARY", "WARM_STANDBY", "FAILOVER_ACTIVE"] },
+    "strategy": { "enum": ["WEIGHTED_DNS", "ANYCAST_BGP", "EDGE_WORKER_SPLIT", "HEALTH_CIRCUIT"] },
+    "health_threshold": { "type": "integer", "minimum": 1, "maximum": 10 },
+    "origin_shield": { "type": "boolean" },
+    "auto_failover": { "type": "boolean" },
+    "owner_team": { "type": "string", "minLength": 2, "maxLength": 64 }
+  }
+}

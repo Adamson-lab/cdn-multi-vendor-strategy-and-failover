@@ -1,0 +1,4 @@
+flowchart TB
+    Mode["mode"] --> Valid{"ACTIVE_PRIMARY, WARM_STANDBY, FAILOVER_ACTIVE?"}
+    Valid -->|Yes| Ok["Valid"]
+    Valid -->|No| Err["Error"]

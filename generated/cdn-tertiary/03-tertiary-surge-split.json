@@ -1,0 +1,14 @@
+{
+  "auto_failover": true,
+  "health_threshold": 2,
+  "mode": "FAILOVER_ACTIVE",
+  "origin_shield": false,
+  "owner_team": "core-network",
+  "posture_tags": [
+    "auto_failover"
+  ],
+  "provider": "cdn-tertiary",
+  "route_id": "cdn-rt-003",
+  "strategy": "EDGE_WORKER_SPLIT",
+  "weight": 5
+}

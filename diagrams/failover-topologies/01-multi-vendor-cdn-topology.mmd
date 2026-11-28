@@ -1,0 +1,14 @@
+flowchart TB
+    subgraph SteeringLayer["Client & DNS Traffic Steering"]
+        Clients["Global Users"] --> GeoDNS["Weighted Geo-Steering"]
+        GeoDNS --> P1["cdn-primary"]
+        GeoDNS --> P2["cdn-secondary"]
+        GeoDNS --> P3["cdn-tertiary"]
+    end
+
+    subgraph OriginLayer["Protected Origin Tier"]
+        P1 --> Shield["Origin Shield & Health Gate"]
+        P2 --> Shield
+        P3 --> Shield
+        Shield --> Origin["Application Origin Pool"]
+    end

@@ -1,0 +1,4 @@
+flowchart LR
+    Team["owner_team"] --> Len{"len >= 2?"}
+    Len -->|Yes| Ok["Valid"]
+    Len -->|No| Err["Error"]

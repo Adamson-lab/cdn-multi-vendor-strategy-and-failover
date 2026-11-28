@@ -1,0 +1,20 @@
+flowchart TB
+    subgraph PolyglotPlane["6-Language System & Scripts"]
+        Py["Python (cdnctl, doctor, ledger, tests)"]
+        Go["Go (src/go_steer/steer.go)"]
+        Rs["Rust (src/rust_probe/probe.rs)"]
+        Ts["TypeScript (src/ts_telemetry/telemetry.ts)"]
+        Ps["PowerShell (scripts/verify_cdn_windows.ps1)"]
+        Sh["Bash (scripts/run_polyglot_checks.sh)"]
+    end
+
+    subgraph IaCPlane["Terraform Modules & Stack"]
+        TfMod["infra/modules/*"]
+        TfStack["infra/stacks/multi-vendor-cdn-failover"]
+        TfMod --> TfStack
+    end
+
+    Sh --> Py
+    Sh -.-> Go
+    Sh -.-> Rs
+    Sh -.-> Ts

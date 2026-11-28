@@ -1,0 +1,3 @@
+flowchart LR
+    Input["Rule Dict"] --> Rego["policies/cdn_failover.rego"]
+    Rego --> Allow["allow_route"]

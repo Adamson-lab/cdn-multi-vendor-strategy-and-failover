@@ -1,0 +1,9 @@
+route_id: cdn-rt-001
+provider: cdn-primary
+weight: 70
+mode: ACTIVE_PRIMARY
+strategy: WEIGHTED_DNS
+health_threshold: 3
+origin_shield: true
+auto_failover: true
+owner_team: edge-delivery

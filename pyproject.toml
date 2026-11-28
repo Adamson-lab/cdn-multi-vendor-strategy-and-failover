@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cdnctl"
+version = "0.1.0"
+description = "Multi-vendor CDN failover validator, posture evaluator, JSON/CSV compiler, and SHA-256 audit ledger"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+cdnctl = "cdnctl.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

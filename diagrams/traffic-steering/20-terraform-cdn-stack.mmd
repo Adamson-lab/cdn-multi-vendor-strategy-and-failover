@@ -1,0 +1,5 @@
+flowchart TB
+    M1["cdn-primary-routing"] --> S["multi-vendor-cdn-failover"]
+    M2["cdn-secondary-routing"] --> S
+    M3["cdn-tertiary-routing"] --> S
+    M4["failover-telemetry-lake"] --> S

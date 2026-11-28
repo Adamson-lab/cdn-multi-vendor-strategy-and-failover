@@ -1,0 +1,3 @@
+provider_id: cdn-secondary
+role: SECONDARY_FAILOVER_EDGE
+default_failover_action: PROMOTE_STANDBY

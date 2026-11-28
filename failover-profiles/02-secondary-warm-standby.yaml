@@ -1,0 +1,9 @@
+route_id: cdn-rt-002
+provider: cdn-secondary
+weight: 25
+mode: WARM_STANDBY
+strategy: HEALTH_CIRCUIT
+health_threshold: 4
+origin_shield: true
+auto_failover: true
+owner_team: edge-delivery

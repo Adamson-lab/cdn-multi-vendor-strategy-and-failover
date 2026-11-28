@@ -1,0 +1,9 @@
+route_id: cdn-rt-003
+provider: cdn-tertiary
+weight: 5
+mode: FAILOVER_ACTIVE
+strategy: EDGE_WORKER_SPLIT
+health_threshold: 2
+origin_shield: false
+auto_failover: true
+owner_team: core-network

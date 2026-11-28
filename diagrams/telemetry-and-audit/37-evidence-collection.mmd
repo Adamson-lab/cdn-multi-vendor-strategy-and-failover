@@ -1,0 +1,5 @@
+flowchart LR
+    EvScript["scripts/collect_evidence.py"] --> Val["validate"]
+    Val --> Comp["compile"]
+    Comp --> Test["unittest"]
+    Test --> JsonOut["evidence/latest-cdn-failover-run.json"]

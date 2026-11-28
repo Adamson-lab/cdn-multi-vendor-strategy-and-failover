@@ -1,0 +1,16 @@
+{
+  "auto_failover": true,
+  "health_threshold": 3,
+  "mode": "ACTIVE_PRIMARY",
+  "origin_shield": true,
+  "owner_team": "edge-delivery",
+  "posture_tags": [
+    "auto_failover",
+    "origin_shield",
+    "majority_weight"
+  ],
+  "provider": "cdn-primary",
+  "route_id": "cdn-rt-001",
+  "strategy": "WEIGHTED_DNS",
+  "weight": 70
+}

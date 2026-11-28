@@ -1,0 +1,3 @@
+flowchart LR
+    Lat["latency_ms"] --> Rust["src/rust_probe/probe.rs"]
+    Rust --> State["HEALTHY_ORIGIN / DEGRADED_FAILOVER"]

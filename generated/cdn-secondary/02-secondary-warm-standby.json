@@ -1,0 +1,15 @@
+{
+  "auto_failover": true,
+  "health_threshold": 4,
+  "mode": "WARM_STANDBY",
+  "origin_shield": true,
+  "owner_team": "edge-delivery",
+  "posture_tags": [
+    "auto_failover",
+    "origin_shield"
+  ],
+  "provider": "cdn-secondary",
+  "route_id": "cdn-rt-002",
+  "strategy": "HEALTH_CIRCUIT",
+  "weight": 25
+}

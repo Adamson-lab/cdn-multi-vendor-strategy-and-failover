@@ -1,0 +1,4 @@
+flowchart LR
+    Flags["origin_shield, auto_failover"] --> IsBool{"type is bool?"}
+    IsBool -->|Yes| Ok["Valid"]
+    IsBool -->|No| Err["Error"]

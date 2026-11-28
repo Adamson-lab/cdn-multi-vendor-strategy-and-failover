@@ -1,0 +1,4 @@
+flowchart LR
+    Weight["weight"] --> Range{"0 <= weight <= 100?"}
+    Range -->|Yes| Ok["Valid"]
+    Range -->|No| Err["Error"]

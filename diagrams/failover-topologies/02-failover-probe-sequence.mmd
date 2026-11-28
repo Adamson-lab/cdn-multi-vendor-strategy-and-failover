@@ -1,0 +1,15 @@
+sequenceDiagram
+    autonumber
+    participant Probe as Edge Health Probe
+    participant Circuit as Failover Controller
+    participant DNS as Steering & Route Compiler
+    participant Ledger as CdnAuditLedger
+
+    Probe->>Circuit: report degraded edge PoP latency
+    alt auto_failover enabled & threshold crossed
+        Circuit->>DNS: reweight primary/secondary/tertiary routes
+        DNS->>Ledger: append(compiled_cdn_rule)
+        Ledger-->>DNS: chained sha256 digest
+    else manual_failover or healthy probe
+        Circuit-->>Probe: hold configured route weights
+    end

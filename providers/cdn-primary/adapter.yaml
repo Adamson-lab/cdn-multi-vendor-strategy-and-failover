@@ -1,0 +1,3 @@
+provider_id: cdn-primary
+role: PRIMARY_EDGE_POP
+default_failover_action: SHIFT_TO_SECONDARY

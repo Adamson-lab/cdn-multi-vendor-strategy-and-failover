@@ -1,0 +1,9 @@
+route_id: cdn-rt-004
+provider: cdn-primary
+weight: 0
+mode: WARM_STANDBY
+strategy: ANYCAST_BGP
+health_threshold: 2
+origin_shield: false
+auto_failover: false
+owner_team: core-network

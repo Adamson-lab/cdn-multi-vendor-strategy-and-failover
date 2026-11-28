@@ -1,0 +1,5 @@
+route_id,provider,weight,mode,strategy,health_threshold,origin_shield,auto_failover,owner_team,posture_tags
+cdn-rt-001,cdn-primary,70,ACTIVE_PRIMARY,WEIGHTED_DNS,3,True,True,edge-delivery,auto_failover|origin_shield|majority_weight
+cdn-rt-002,cdn-secondary,25,WARM_STANDBY,HEALTH_CIRCUIT,4,True,True,edge-delivery,auto_failover|origin_shield
+cdn-rt-003,cdn-tertiary,5,FAILOVER_ACTIVE,EDGE_WORKER_SPLIT,2,False,True,core-network,auto_failover
+cdn-rt-004,cdn-primary,0,WARM_STANDBY,ANYCAST_BGP,2,False,False,core-network,manual_failover

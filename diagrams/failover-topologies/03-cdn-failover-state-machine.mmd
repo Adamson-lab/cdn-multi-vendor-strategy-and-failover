@@ -1,0 +1,6 @@
+stateDiagram-v2
+    [*] --> ACTIVE_PRIMARY
+    ACTIVE_PRIMARY --> FAILOVER_ACTIVE: health_threshold breached & auto_failover
+    WARM_STANDBY --> FAILOVER_ACTIVE: traffic weight promoted
+    FAILOVER_ACTIVE --> WARM_STANDBY: primary PoP recovered
+    FAILOVER_ACTIVE --> ACTIVE_PRIMARY: full cutback verified

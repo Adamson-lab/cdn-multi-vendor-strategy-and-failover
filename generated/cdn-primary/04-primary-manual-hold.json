@@ -1,0 +1,14 @@
+{
+  "auto_failover": false,
+  "health_threshold": 2,
+  "mode": "WARM_STANDBY",
+  "origin_shield": false,
+  "owner_team": "core-network",
+  "posture_tags": [
+    "manual_failover"
+  ],
+  "provider": "cdn-primary",
+  "route_id": "cdn-rt-004",
+  "strategy": "ANYCAST_BGP",
+  "weight": 0
+}

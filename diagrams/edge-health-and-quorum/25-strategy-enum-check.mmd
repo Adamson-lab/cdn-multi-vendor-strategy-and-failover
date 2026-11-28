@@ -1,0 +1,4 @@
+flowchart TB
+    Strat["strategy"] --> Valid{"WEIGHTED_DNS, ANYCAST_BGP, EDGE_WORKER_SPLIT, HEALTH_CIRCUIT?"}
+    Valid -->|Yes| Ok["Valid"]
+    Valid -->|No| Err["Error"]
